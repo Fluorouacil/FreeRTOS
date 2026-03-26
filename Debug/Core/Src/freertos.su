@@ -1,0 +1,10 @@
+../Core/Src/freertos.c:113:6:MX_FREERTOS_Init	8	static
+../Core/Src/freertos.c:168:6:StartDefaultTask	16	static
+../Core/Src/freertos.c:186:6:StartTask02	40	static
+../Core/Src/freertos.c:216:6:StartTask03	32	static
+../Core/Src/freertos.c:244:6:StartTask04	112	static
+../Core/Src/freertos.c:278:6:lcd_send_cmd	32	static
+../Core/Src/freertos.c:290:6:lcd_send_data	32	static
+../Core/Src/freertos.c:302:6:lcd_send_string	16	static
+../Core/Src/freertos.c:307:6:lcd_put_cur	16	static
+../Core/Src/freertos.c:317:6:lcd_init	8	static
